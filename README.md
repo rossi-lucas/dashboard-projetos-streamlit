@@ -101,4 +101,4 @@ Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
 
 ## Autor
 
-**[SEU NOME]** · [github.com/SEU_USUARIO](https://github.com/SEU_USUARIO)
+Lucas Rossi Pereira · [github.com/rossi-lucas](https://github.com/rossi-lucas)
